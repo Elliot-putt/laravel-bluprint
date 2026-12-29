@@ -15,6 +15,9 @@ A clean Laravel + Vue 3 + Inertia.js starter template with authentication, moder
    > **Note**: This clones YOUR fork, so any changes you push will go to your repository, not the original.
 
 ### Setup
+
+Requires PHP 8.4+, Composer and Node 22.12+.
+
 1. **Copy environment file**:
    ```bash
    cp .env.example .env
@@ -90,7 +93,7 @@ These binary files must be replaced manually with your own branding:
 
 ## ✨ Features
 
-- ✅ **Laravel Breeze** authentication
+- ✅ **Email and password** authentication
 - ✅ **Vue 3 + Inertia.js** SPA experience
 - ✅ **Clean black/white theme**
 - ✅ **Responsive design**
@@ -100,10 +103,11 @@ These binary files must be replaced manually with your own branding:
 
 ## 🛠️ Tech Stack
 
-- **Backend**: Laravel 11
+- **Backend**: Laravel 13 (PHP 8.4+)
 - **Frontend**: Vue 3 + Inertia.js
-- **Styling**: Tailwind CSS
-- **Authentication**: Laravel Breeze
+- **Styling**: Tailwind CSS 4
+- **Build**: Vite 8 (Node 22.12+)
+- **Authentication**: built-in email and password
 
 ## 📝 Next Steps
 

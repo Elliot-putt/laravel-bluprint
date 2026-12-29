@@ -1,5 +1,5 @@
 <template>
-    <label class="block text-sm font-medium text-gray-900 mb-1">
+    <label class="mb-1 block text-sm font-medium text-gray-900">
         <slot>{{ value }}</slot>
     </label>
 </template>

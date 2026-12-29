@@ -3,15 +3,16 @@
 namespace App\Services;
 
 use App\Models\User;
+use Illuminate\Support\Arr;
 
 class UserService
 {
     public function store(array $data): ?User
     {
         return User::create([
-            'name' => array_get($data, 'name'),
-            'email' => array_get($data, 'email'),
-            'email_verified_at' => array_get($data, 'email_verified_at'),
+            'name' => Arr::get($data, 'name'),
+            'email' => Arr::get($data, 'email'),
+            'email_verified_at' => Arr::get($data, 'email_verified_at'),
             'password' => bcrypt($data['password']),
         ]);
     }

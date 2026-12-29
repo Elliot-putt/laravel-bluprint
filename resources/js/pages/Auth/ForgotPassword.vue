@@ -29,11 +29,8 @@ const submit = () => {
     <GuestLayout>
         <Head title="Forgot Password" />
 
-        <!-- Header with Logo -->
         <div class="mb-6 text-center">
-            <span class="text-xl font-bold text-black">
-                Laravel Blueprint
-            </span>
+            <span class="text-xl font-bold text-black"> Laravel Blueprint </span>
             <h2 class="mt-2 text-xl font-semibold text-gray-900">Password Recovery</h2>
         </div>
 
@@ -41,10 +38,7 @@ const submit = () => {
             Forgot your password? No problem. Enter your email address and we'll send you a password reset link.
         </div>
 
-        <div
-            v-if="status"
-            class="mb-4 p-3 bg-green-50 border border-green-200 rounded-md text-sm font-medium text-green-800"
-        >
+        <div v-if="status" class="mb-4 rounded-md border border-green-200 bg-green-50 p-3 text-sm font-medium text-green-800">
             {{ status }}
         </div>
 
@@ -67,22 +61,13 @@ const submit = () => {
             </div>
 
             <div class="mt-6">
-                <PrimaryButton
-                    class="w-full justify-center"
-                    :class="{ 'opacity-70': form.processing }"
-                    :disabled="form.processing"
-                >
+                <PrimaryButton class="w-full justify-center" :class="{ 'opacity-70': form.processing }" :disabled="form.processing">
                     {{ form.processing ? 'Sending...' : 'Send Password Reset Link' }}
                 </PrimaryButton>
             </div>
 
             <div class="mt-4 text-center">
-                <Link
-                    :href="route('login')"
-                    class="text-sm text-gray-600 hover:text-black transition-colors"
-                >
-                    Return to login
-                </Link>
+                <Link :href="route('login')" class="text-sm text-gray-600 transition-colors hover:text-black"> Return to login </Link>
             </div>
         </form>
     </GuestLayout>

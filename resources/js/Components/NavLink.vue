@@ -1,9 +1,5 @@
 <template>
-    <Link
-        :href="href"
-        :class="linkClasses"
-        v-bind="$attrs"
-    >
+    <Link :href="href" :class="linkClasses" v-bind="$attrs">
         <slot />
     </Link>
 </template>

@@ -38,7 +38,6 @@ const submit = () => {
     <GuestLayout>
         <Head title="Log in" />
 
-        <!-- Header with Logo -->
         <div class="mb-8 text-center">
             <span class="text-xl font-bold text-black">
                 {{ appName }}
@@ -47,7 +46,7 @@ const submit = () => {
             <p class="text-sm text-gray-600">Sign in to your account to continue</p>
         </div>
 
-        <div v-if="status" class="mb-4 p-3 bg-green-50 border border-green-200 rounded-md text-sm font-medium text-green-800">
+        <div v-if="status" class="mb-4 rounded-md border border-green-200 bg-green-50 p-3 text-sm font-medium text-green-800">
             {{ status }}
         </div>
 
@@ -93,32 +92,18 @@ const submit = () => {
             </div>
 
             <div class="mt-6">
-                <PrimaryButton
-                    class="w-full justify-center"
-                    :class="{ 'opacity-70': form.processing }"
-                    :disabled="form.processing"
-                >
+                <PrimaryButton class="w-full justify-center" :class="{ 'opacity-70': form.processing }" :disabled="form.processing">
                     {{ form.processing ? 'Logging in...' : 'Log in' }}
                 </PrimaryButton>
             </div>
 
             <div class="mt-4 flex items-center justify-between">
-                <Link
-                    v-if="canResetPassword"
-                    :href="route('password.request')"
-                    class="text-sm text-gray-600 hover:text-black transition-colors"
-                >
+                <Link v-if="canResetPassword" :href="route('password.request')" class="text-sm text-gray-600 transition-colors hover:text-black">
                     Forgot your password?
                 </Link>
 
-                <Link
-                    :href="route('register')"
-                    class="text-sm text-gray-600 hover:text-black transition-colors"
-                >
-                    Don't have an account?
-                </Link>
+                <Link :href="route('register')" class="text-sm text-gray-600 transition-colors hover:text-black"> Don't have an account? </Link>
             </div>
         </form>
     </GuestLayout>
 </template>
-

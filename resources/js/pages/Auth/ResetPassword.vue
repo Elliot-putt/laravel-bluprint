@@ -66,14 +66,7 @@ const submit = () => {
 
             <div class="mt-4">
                 <InputLabel for="password" value="New Password" />
-                <TextInput
-                    id="password"
-                    type="password"
-                    class="mt-1 block w-full"
-                    v-model="form.password"
-                    required
-                    autocomplete="new-password"
-                />
+                <TextInput id="password" type="password" class="mt-1 block w-full" v-model="form.password" required autocomplete="new-password" />
                 <InputError class="mt-2" :message="form.errors.password" />
             </div>
 
@@ -91,22 +84,13 @@ const submit = () => {
             </div>
 
             <div class="mt-6">
-                <PrimaryButton
-                    class="w-full justify-center"
-                    :class="{ 'opacity-70': form.processing }"
-                    :disabled="form.processing"
-                >
+                <PrimaryButton class="w-full justify-center" :class="{ 'opacity-70': form.processing }" :disabled="form.processing">
                     {{ form.processing ? 'Resetting...' : 'Reset Password' }}
                 </PrimaryButton>
             </div>
 
             <div class="mt-4 text-center">
-                <Link
-                    :href="route('login')"
-                    class="text-sm text-gray-600 hover:text-black transition-colors"
-                >
-                    Return to login
-                </Link>
+                <Link :href="route('login')" class="text-sm text-gray-600 transition-colors hover:text-black"> Return to login </Link>
             </div>
         </form>
     </GuestLayout>

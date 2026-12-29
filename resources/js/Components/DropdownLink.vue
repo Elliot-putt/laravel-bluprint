@@ -1,17 +1,12 @@
 <template>
-    <Link
-        :href="href"
-        :method="method"
-        :as="as"
-        :class="linkClasses"
-        v-bind="$attrs"
-    >
+    <Link :href="href" :method="method" :as="as" :class="linkClasses" v-bind="$attrs">
         <slot />
     </Link>
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue';
+import type { Method } from '@inertiajs/core';
+import { computed, type PropType } from 'vue';
 import { Link } from '@inertiajs/vue3';
 
 defineProps({
@@ -20,7 +15,7 @@ defineProps({
         required: true,
     },
     method: {
-        type: String,
+        type: String as PropType<Method>,
         default: 'get',
     },
     as: {

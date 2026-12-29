@@ -30,7 +30,6 @@ const submit = () => {
     <GuestLayout>
         <Head title="Register" />
 
-        <!-- Header with Logo -->
         <div class="mb-8 text-center">
             <span class="text-xl font-bold text-black">
                 {{ appName }}
@@ -106,20 +105,13 @@ const submit = () => {
             </div>
 
             <div class="mt-6">
-                <PrimaryButton
-                    class="w-full justify-center"
-                    :class="{ 'opacity-70': form.processing }"
-                    :disabled="form.processing"
-                >
+                <PrimaryButton class="w-full justify-center" :class="{ 'opacity-70': form.processing }" :disabled="form.processing">
                     {{ form.processing ? 'Creating account...' : 'Register' }}
                 </PrimaryButton>
             </div>
 
             <div class="mt-4 text-center">
-                <Link
-                    :href="route('login')"
-                    class="text-sm text-gray-600 hover:text-black transition-colors"
-                >
+                <Link :href="route('login')" class="text-sm text-gray-600 transition-colors hover:text-black">
                     Already have an account? Sign in
                 </Link>
             </div>

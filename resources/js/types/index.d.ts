@@ -1,5 +1,5 @@
 import type { PageProps } from '@inertiajs/core';
-import type { LucideIcon } from 'lucide-vue-next';
+import type { LucideIcon } from '@lucide/vue';
 import type { Config } from 'ziggy-js';
 
 export interface Auth {
@@ -34,9 +34,6 @@ export interface User {
     email_verified_at: string | null;
     created_at: string;
     updated_at: string;
-    jira_token?: string | null;
-    jira_domain?: string | null;
-    jira_connected_email?: string | null;
 }
 
 export type BreadcrumbItemType = BreadcrumbItem;

@@ -2,5 +2,5 @@
 
 return [
     App\Providers\AppServiceProvider::class,
-    \SocialiteProviders\Manager\ServiceProvider::class
+    App\Providers\TypeScriptTransformerServiceProvider::class,
 ];

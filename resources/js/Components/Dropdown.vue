@@ -4,11 +4,7 @@
             <slot name="trigger" />
         </div>
 
-        <div
-            v-show="open"
-            @click="open = false"
-            class="fixed inset-0 z-40"
-        ></div>
+        <div v-show="open" @click="open = false" class="fixed inset-0 z-40"></div>
 
         <transition
             enter-active-class="transition ease-out duration-200"
@@ -21,12 +17,9 @@
             <div
                 v-show="open"
                 class="absolute z-50 mt-2 rounded-md shadow-lg"
-                :class="[
-                    align === 'right' ? 'right-0' : 'left-0',
-                    width === '48' ? 'w-48' : 'w-56'
-                ]"
+                :class="[align === 'right' ? 'right-0' : 'left-0', width === '48' ? 'w-48' : 'w-56']"
             >
-                <div class="py-1 bg-white rounded-md ring-1 ring-black ring-opacity-5">
+                <div class="rounded-md bg-white py-1 ring-1 ring-black/5">
                     <slot name="content" />
                 </div>
             </div>
@@ -50,7 +43,7 @@ defineProps({
 
 const open = ref(false);
 
-const closeOnEscape = (e) => {
+const closeOnEscape = (e: KeyboardEvent) => {
     if (open.value && e.keyCode === 27) {
         open.value = false;
     }

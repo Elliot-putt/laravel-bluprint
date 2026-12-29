@@ -6,7 +6,7 @@
         :checked="checked"
         :class="checkboxClasses"
         type="checkbox"
-        @change="$emit('update:checked', $event.target.checked)"
+        @change="$emit('update:checked', ($event.target as HTMLInputElement).checked)"
         v-bind="$attrs"
     />
 </template>
@@ -36,6 +36,6 @@ defineProps({
 defineEmits(['update:checked']);
 
 const checkboxClasses = computed(() => {
-    return 'rounded border-gray-300 text-black shadow-sm focus:border-black focus:ring focus:ring-black focus:ring-opacity-50';
+    return 'rounded-sm border-gray-300 text-black shadow-xs focus:border-black focus:ring-3 focus:ring-black/50';
 });
 </script>
